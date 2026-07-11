@@ -1,0 +1,193 @@
+/* Premium Dark Mode Stylesheet for PX4 Recon F450 Launcher */
+
+QWidget {
+    background-color: #12161f;
+    color: #e2e8f0;
+    font-family: "Outfit", "Inter", "Segoe UI", "Arial", sans-serif;
+    font-size: 13px;
+}
+
+/* Sidebar navigation panel */
+#sidebar {
+    background-color: #0b0e14;
+    border-right: 1px solid #1e293b;
+    min-width: 200px;
+    max-width: 260px;
+}
+
+#sidebar QLabel {
+    background-color: transparent;
+    color: #f8fafc;
+}
+
+#sidebar QPushButton {
+    background-color: transparent;
+    color: #94a3b8;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: bold;
+}
+
+#sidebar QPushButton:hover {
+    background-color: #1e293b;
+    color: #f1f5f9;
+}
+
+#sidebar QPushButton:checked {
+    background-color: #00d2ff;
+    color: #0b0e14;
+}
+
+/* Content Pane Group Box */
+QGroupBox {
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    margin-top: 16px;
+    padding-top: 16px;
+    font-weight: bold;
+    color: #00d2ff;
+    background-color: #1a202c;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 12px;
+    padding: 0px 5px;
+    background-color: #1a202c;
+}
+
+/* Inputs and Forms */
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox {
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    padding: 6px 12px;
+    color: #f1f5f9;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus {
+    border: 1px solid #00d2ff;
+}
+
+QComboBox::drop-down {
+    border: none;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #334155;
+    color: #f1f5f9;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #475569;
+}
+
+QPushButton:pressed {
+    background-color: #1e293b;
+}
+
+QPushButton:disabled {
+    background-color: #0f172a;
+    color: #475569;
+    border: 1px solid #1e293b;
+}
+
+/* Custom Special Buttons */
+#primaryButton {
+    background-color: #00e676;
+    color: #050505;
+    border: none;
+}
+
+#primaryButton:hover {
+    background-color: #00ff7f;
+}
+
+#primaryButton:pressed {
+    background-color: #00b359;
+}
+
+#dangerButton {
+    background-color: #d32f2f;
+    color: #ffffff;
+    border: none;
+}
+
+#dangerButton:hover {
+    background-color: #f44336;
+}
+
+#dangerButton:pressed {
+    background-color: #9a0007;
+}
+
+/* Terminal Console Panel */
+#terminalConsole {
+    background-color: #05070a;
+    border: 1px solid #1e293b;
+    border-radius: 8px;
+    color: #00ff66;
+    font-family: "Fira Code", "DejaVu Sans Mono", "Monospace", Courier, monospace;
+    font-size: 11px;
+}
+
+/* Scrollbars */
+QScrollBar:vertical {
+    border: none;
+    background-color: #0f172a;
+    width: 10px;
+    margin: 0px 0px 0px 0px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #334155;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #475569;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+}
+
+/* Table Widget styling */
+QTableWidget {
+    background-color: #0f172a;
+    border: 1px solid #1e293b;
+    gridline-color: #1e293b;
+    border-radius: 6px;
+    color: #e2e8f0;
+}
+
+QHeaderView::section {
+    background-color: #1e293b;
+    color: #f1f5f9;
+    padding: 6px;
+    border: 1px solid #0f172a;
+}
+
+/* Dashboard status indicators */
+#statusCard {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+#statusIndicator {
+    font-weight: bold;
+    border-radius: 4px;
+    padding: 2px 8px;
+}

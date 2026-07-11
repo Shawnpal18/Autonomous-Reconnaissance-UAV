@@ -1,0 +1,12 @@
+numpy
+opencv-python
+ultralytics
+torch
+torchvision
+matplotlib
+pandas
+opencv-contrib-python
+mavsdk
+pymavlink
+rclpy
+cv_bridge

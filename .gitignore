@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# MATLAB
+*.asv
+
+# Ubuntu
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# YOLO
+runs/
+
+# PX4 build
+PX4-Autopilot/build/
+
+# Gazebo cache
+~/.gazebo
+
+# Python cache
+.pytest_cache/

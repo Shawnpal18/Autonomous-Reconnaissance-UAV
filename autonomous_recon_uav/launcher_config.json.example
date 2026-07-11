@@ -1,0 +1,8 @@
+{
+    "px4_dir": "/path/to/your/PX4-Autopilot",
+    "qgc_path": "/path/to/your/QGroundControl.AppImage",
+    "airframe_path": "/path/to/your/PX4-Autopilot/ROMFS/px4fmu_common/init.d-posix/airframes/4022_gz_recon_f450",
+    "model_path": "/path/to/your/PX4-Autopilot/Tools/simulation/gz/models/recon_f450",
+    "gazebo_cmd": "gz",
+    "make_command": ["make", "px4_sitl", "gz_recon_f450"]
+}
